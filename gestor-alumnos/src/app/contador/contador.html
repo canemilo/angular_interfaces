@@ -1,0 +1,10 @@
+<h3>Contador : {{contador}} </h3>
+<button (click)="incrementar(1)">+1</button>
+<button (click)="incrementar(-1)">-1</button>
+<button (click)="reset()">Reset</button>
+<hr>
+<button (click)="incrementar(1)" [disabled]="contador >= limite">+1</button>
+
+<p [style.color]="contador >= limite ? 'red' : 'green'">
+  Límite: {{ limite }}
+</p>

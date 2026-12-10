@@ -9,5 +9,5 @@ import { HeroesModule } from './heroes/heroes.module';
   templateUrl: './app.html',
 })
 export class App {
-  public title = 'Daniel Garrido';
+  public title = 'HE CAMBIADO EL NOMBRE';
 }
