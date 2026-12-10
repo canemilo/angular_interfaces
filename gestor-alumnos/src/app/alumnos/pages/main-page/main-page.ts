@@ -32,6 +32,8 @@ agregarAlumno(alumno:Alumno):void{
 }
 
 
-
+eliminarAlumno(index:number):void{
+  this.alumnos.splice(index,1);
+}
 
 }

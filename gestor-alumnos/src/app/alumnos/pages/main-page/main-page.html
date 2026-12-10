@@ -1,27 +1,13 @@
 <h2>Alumnos</h2>
-<app-alumnos-formulario>"agregarAlumno($event)</app-alumnos-formulario>
-<app-alumnos-lista [alumnos]="alumnos"></app-alumnos-lista>
-<!-- Sintaxis clásica: *ngIf, *ngFor, ng-template -->
-<ul *ngIf="mostrarLista; else listaOculta">
-  <li *ngFor="let alumno of alumnos; let i = index">
-    {{ i + 1 }}. {{ alumno.nombre }} — {{ alumno.nota }}
-    <span *ngIf="alumno.nota < 5">(suspenso)</span>
-  </li>
-</ul>
 
-<ng-template #listaOculta>
-  <p>La lista está oculta.</p>
-</ng-template>
+<app-alumnos-formulario (onNuevoAlumno)="agregarAlumno($event)"></app-alumnos-formulario>
 
-<hr>
+<button (click)="mostrarAlumnosLista()">
+  {{ mostrarLista ? 'Ocultar' : 'Mostrar' }} lista
+</button>
 
-<!-- Sintaxis nueva: @if, @for -->
 @if (mostrarLista) {
-  @for (alumno of alumnos; track alumno.id; let i = $index) {
-    <p>{{ i + 1 }}. {{ alumno.nombre }}</p>
-  } @empty {
-    <p>No hay alumnos</p>
-  }
+  <app-alumnos-lista [alumnos]="alumnos" (onDelete)="eliminarAlumno($event)"></app-alumnos-lista>
 } @else {
   <p>La lista está oculta.</p>
 }

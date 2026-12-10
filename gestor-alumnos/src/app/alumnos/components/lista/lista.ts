@@ -1,4 +1,4 @@
-import { Component,Input} from '@angular/core';
+import { Component,EventEmitter,Input, Output} from '@angular/core';
 import { Alumno } from '../../interfaces/alumno.interface';
 @Component({
   selector: 'app-alumnos-lista',
@@ -9,6 +9,11 @@ import { Alumno } from '../../interfaces/alumno.interface';
 export class Lista {
 @Input() public alumnos : Alumno [] = [];
 
+@Output() public onDelete = new EventEmitter<number>();
 
+
+eliminar(index:number):void{
+  this.onDelete.emit(index);
+}
 
 }
