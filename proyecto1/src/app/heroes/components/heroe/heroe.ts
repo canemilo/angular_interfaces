@@ -18,9 +18,6 @@ export class Heroe {
     return `${this.nombre} - ${this.edad}`;
   }
 
-  private cambiarNombrePrivado(): void {
-    this.nombre = 'Kakarot';
-  }
 
   public cambiarNombre(): void {
     this.nombre = 'Vegeta';
@@ -29,4 +26,7 @@ export class Heroe {
   public cambiarEdad(): void {
     this.edad = 39;
   }
+
+
+
 }

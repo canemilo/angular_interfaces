@@ -11,6 +11,12 @@
 
   <dt>Descripción:</dt>
   <dd>{{ getDescripcionHeroe() }}</dd>
+
+  <dt> Cambiar nombre:</dt>
+  <dd>{{ cambiarNombre() }}</dd>
+
+  <dt> Cambiar edad:</dt>
+  <dd>{{ cambiarEdad() }}</dd>
 </dl>
 
 <button *ngIf="nombre === 'Goku'" class="btn btn-primary" type="button" (click)="cambiarNombre()">

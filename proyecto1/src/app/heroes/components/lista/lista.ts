@@ -19,4 +19,16 @@ export class Lista {
     'Chiaotzu',
     'Master Roshi',
   ];
+  public heroeEliminado?: string;
+  public heroesEliminados: string[] = [];
+  public eliminarUltimoHeroe(): void {
+    this.heroeEliminado = this.nombresHeroes.pop();
+  }
+
+  public aniadirHeroe(): void {
+    if (this.heroeEliminado) {
+      this.nombresHeroes.push(this.heroeEliminado);
+      this.heroeEliminado = undefined; // Lo vaciamos para no añadirlo dos veces
+    }
+  }
 }

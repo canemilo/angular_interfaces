@@ -1,14 +1,15 @@
-<h1>DBZ Personajes</h1>
+<h1><strong>DBZ Personajes</strong></h1>
 <hr>
 
 <div class="row">
   <div class="col">
-    <dbz-lista [listaPersonajes]="personajes"></dbz-lista>
+    <dbz-lista
+      [listaPersonajes]="personajes"
+      (onDelete)="onDeletePersonaje($event)">
+    </dbz-lista>
   </div>
 
   <div class="col">
-    <dbz-add-personaje></dbz-add-personaje>
+    <dbz-add-personaje (onNewPersonaje)="onNewPersonaje($event)"></dbz-add-personaje>
   </div>
 </div>
-
-

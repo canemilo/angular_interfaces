@@ -11,4 +11,6 @@ import { DbzModule } from './dbz/dbz-module'; // Verifica si tu carpeta es 'dbz'
 })
 export class App {
   public title = 'Daniel Garrido';
+
+
 }

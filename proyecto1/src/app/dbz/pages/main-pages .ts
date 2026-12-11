@@ -1,33 +1,30 @@
-
 import { Component } from '@angular/core';
+import { DBZService } from '../services/dbz-services';
 import { Personaje } from '../interfaces/personaje.interfaces';
 
 @Component({
   selector: 'app-dbz-main-pages',
-  standalone : false,
+  standalone: false,
   templateUrl: 'main-pages.html'
 })
-
 export class MainPageComponent {
+  constructor(
+    private dbzService: DBZService
+  ) {}
 
-  public personajes:Personaje[]=[{
-    nombre:'Krilin',
-    fuerza:500
+  public onDeletePersonaje(id: string): void {
+    this.dbzService.onDeletePersonajeById(id);
+  }
 
-  },{
-    nombre:'Goku',
-    fuerza:10000
+  get personajes():Personaje[] {
+    return this.dbzService.personajes;
+  }
 
-  },{
-    nombre:'Satan',
-    fuerza:450
-  },{
-    nombre:'Trunks',
-    fuerza:3000
-  },{
-    nombre:'Vegeta',
-    fuerza:10000
-  }];
-
+  onDeletePersonajeB(id: string): void {
+    this.dbzService.onDeletePersonajeById(id);
+  }
+  onNewPersonaje(personaje: Personaje): void {
+    this.dbzService.addPersonaje(personaje);
+  }
 
 }

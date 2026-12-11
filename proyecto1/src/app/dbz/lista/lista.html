@@ -1,11 +1,14 @@
 <h4>Listado</h4>
 <ul class="list-group">
-  @for (personaje of listaPersonajes; track $index ) {
-    <li class="list-group-item">
-      <span>{{personaje.nombre}} - </span>
-      <strong> Fuerza: </strong>
-      <span>{{personaje.fuerza}}</span>
-    </li>
-  }
+  @for (personaje of listaPersonajes; track $index) {
+    <li class="list-group-item d-flex justify-content-between align-items-center">
+      <div>
+        <span>{{ $index + 1 }}. </span>
+        <span>{{ personaje.nombre }} - </span>
+        <strong>Fuerza: </strong>
+        <span>{{ personaje.fuerza }}</span>
+      </div>
 
+<button type="button" (click)="emitDelete(personaje.id)" class="btn btn-danger">X</button>    </li>
+  }
 </ul>

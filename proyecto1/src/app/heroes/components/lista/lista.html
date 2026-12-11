@@ -4,4 +4,20 @@
   @for (nombre of nombresHeroes; track nombre) {
     <li class="list-group-item">{{ nombre }}</li>
   }
-</ul>
+
+  @if (nombresHeroes.length > 0) {
+    <button class="btn btn-outline-danger" (click)="eliminarUltimoHeroe()">
+      Borrar ultimo heroe
+    </button>
+  } @else {
+    <h3>No quedan heroes que borrar</h3>
+  }
+
+
+@if (heroeEliminado) {
+  <button class="btn btn-outline-success mt-2 ms-2" (click)="aniadirHeroe()">
+    Añadir Heroe ({{heroeEliminado}})
+  </button>
+} @else {
+  <h3>No se ha eliminado ningun heroe</h3>
+}

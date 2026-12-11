@@ -1,6 +1,24 @@
 <h4>Añadir personaje</h4>
-<form class="row">
-  <input type="text" class="form-control mb-2" placeholder="Nombre">
-  <input type="text" class="form-control mb-2" placeholder="Fuerza">
+<form class="row" (ngSubmit)="emitPersonaje()">
+  <input
+    type="text"
+    [(ngModel)]="personaje.id"
+    name="id"
+    class="form-control mb-2"
+    placeholder="ID">
+  <input
+    type="text"
+    [(ngModel)]="personaje.nombre"
+    name="nombre"
+    class="form-control mb-2"
+    placeholder="Nombre">
+
+  <input
+    type="number"
+    [(ngModel)]="personaje.fuerza"
+    name="fuerza"
+    class="form-control mb-2"
+    placeholder="Fuerza">
+
   <button type="submit" class="btn btn-primary">Añadir</button>
 </form>
