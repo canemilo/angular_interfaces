@@ -1,0 +1,10 @@
+section {
+  max-width:500px;
+  margin:0 auto;
+  padding-top: 32px;
+
+}
+
+.azul { background-color: #1e5fd6; color: white; }
+.rojo { background-color: #d6202f; color: white; }
+.gris { background-color: #d9d9d9; }

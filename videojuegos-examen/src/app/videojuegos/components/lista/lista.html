@@ -1,0 +1,21 @@
+<section>
+<p>Lista ha recibido {{ videojuegos.length }} videojuegos</p>
+<ul>
+  @for (juego of videojuegos;track juego.id;let i=$index,
+  last = $last,first = $first,odd = $odd){
+    <li [ngClass]="{
+      'azul':first && !last,
+      'rojo':last,
+      'gris':odd && !first && !last
+    }">
+      {{i+1}}. {{juego.nombre}} - {{juego.precio}}
+      <button type="button">Eliminar</button>
+    </li>
+  } @empty {
+    <li>No quedan videojuegos</li>
+  }
+
+
+
+</ul>
+</section>

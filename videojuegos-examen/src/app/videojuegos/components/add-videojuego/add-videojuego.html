@@ -1,0 +1,13 @@
+<h3>Añadir videojuego</h3>>
+
+<form (ngSubmit)="agregar()">
+
+  <input type="text" name="nombre" placeholder="Nombre" [(ngModel)]="nombre">
+  <input type="number" name="precio" placeholder="Precio" min="0" [(ngModel)]="precio">
+  <button type="submit">Añadir</button>
+
+</form>
+@if(error){
+  <p class="error">{{error}}</p>
+}
+
