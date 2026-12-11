@@ -1,0 +1,8 @@
+<h3>Añadir alumno</h3>
+<form (ngSubmit)="agregar()">
+  <input type="text"   name="nombre" placeholder="Nombre" [(ngModel)]="alumno.nombre">
+  <input type="number" name="nota"   placeholder="Nota"   [(ngModel)]="alumno.nota">
+  <button type="submit">Añadir</button>
+</form>
+
+<p>Escribiendo: {{ alumno.nombre }} ({{ alumno.nota }})</p>

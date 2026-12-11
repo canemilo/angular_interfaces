@@ -1,0 +1,13 @@
+<div>
+  <h3>{{ centroActual.nombre | uppercase }}</h3>
+  <p>Localidad: {{ centroActual.localidad }}</p>
+  <img [src]="centroActual.logo" [alt]="centroActual.nombre" width="120" />
+
+  <ul>
+    @for (familia of centroActual.familias; track $index) {
+      <li>{{ familia }}</li>
+    }
+  </ul>
+  
+  <button class="btn btn-primary" (click)="cambiarCentro()">Cambiar Centro</button>
+</div>

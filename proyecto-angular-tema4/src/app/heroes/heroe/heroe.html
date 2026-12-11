@@ -1,0 +1,20 @@
+<p><strong>HEROE$</strong></p>
+
+<h1>GOKU</h1>
+<dl>
+  <td>Nombre:</td>
+  <dd>{{nombre}}</dd>
+
+  <td>Edad:</td>
+  <dd>{{edad}}</dd>
+
+
+  <dd><strong>Cambiar Nombre : </strong></dd><button (click)="cambiarNombre()"> "CAMBIAR NOMBRE"</button>
+
+
+  <dt>Descripcion HEROE : </dt>
+@if (verDescripcion) {
+  <dd>{{getDescripcion()}}</dd>
+} @else {
+<button (click)="verDescripcion = true"> "DESCRIPCION"</button>
+}

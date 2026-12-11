@@ -1,0 +1,14 @@
+<section><h2>Alumnos</h2>
+
+<app-alumnos-formulario (onNuevoAlumno)="agregarAlumno($event)"></app-alumnos-formulario>
+
+<button (click)="mostrarAlumnosLista()">
+  {{ mostrarLista ? 'Ocultar' : 'Mostrar' }} lista
+</button>
+
+@if (mostrarLista) {
+  <app-alumnos-lista [alumnos]="alumnos" (onDelete)="eliminarAlumno($event)"></app-alumnos-lista>
+} @else {
+  <p>La lista está oculta.</p>
+}
+</section>

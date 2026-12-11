@@ -1,0 +1,14 @@
+<section>
+@if (isLoged) {
+ <h1>COMPONENTE USUARIO</h1>
+ <img (click)="greet()"
+ alt="photo" src="https://github.com/canemilo.png" />
+ <p>Bienvenido , {{username}} </p>
+}@else{
+  <p>Inicia sesion</p>
+  <button (click)="isLoged = true">Log in</button>
+}
+<app-games username = "{{username}}"></app-games>
+</section>
+
+

@@ -1,0 +1,15 @@
+section {
+  max-width:500px;
+  margin:0 auto;
+  padding-top: 32px;
+
+}
+li {
+  list-style: none;
+  padding: 8px 12px;
+  margin-bottom: 4px;
+}
+
+.azul {background-color: blue; color:white}
+.rojo {background-color: rgb(255, 0, 8); color:white}
+.gris {background-color: rgb(88, 88, 89); color:white}
